@@ -1,0 +1,23 @@
+{
+  "kind": "switcher", "look": "safar", "colour": "express",
+  "name": "Neha Pillai",
+  "role": "From 7 years of teaching maths to data analysis",
+  "about": "I taught maths to 14-year-olds for seven years. The part I loved most was finding out from the marks why a whole class was stuck. Now I want to do that work full time.",
+  "location": "Kochi", "email": "neha@living-portfolio.invalid",
+  "links": [{ "label": "LinkedIn", "url": "https://www.linkedin.com" }],
+  "carry": [
+    { "title": "Explaining numbers", "about": "I can make a chart clear to someone who is afraid of maths." },
+    { "title": "Staying calm", "about": "Forty teenagers on a Friday afternoon is good training for a deadline." },
+    { "title": "Finding the cause", "about": "I look for why a number moved before I report that it moved." }
+  ],
+  "skills": ["Excel", "SQL", "Power BI", "Python", "Statistics", "Presenting"],
+  "projects": [
+    { "title": "Why did class 9 fall behind?", "about": "I put three years of test marks side by side and found that one missed chapter explained most of the drop.", "tags": "Excel, Statistics" },
+    { "title": "Bus delay map", "about": "A dashboard of which city routes run late, and at what time of day.", "tags": "SQL, Power BI", "link": "https://github.com" }
+  ],
+  "work": [
+    { "title": "Maths teacher", "place": "A school in Kochi", "dates": "2019 to 2026", "about": "- Taught classes 8 to 10\n- Built the marks tracker that the whole school now uses" }
+  ],
+  "education": [{ "title": "B.Sc. in Mathematics", "place": "A college in Kerala", "dates": "2015 to 2018" }],
+  "certificates": [{ "title": "Data analysis with SQL", "by": "Online course" }]
+}

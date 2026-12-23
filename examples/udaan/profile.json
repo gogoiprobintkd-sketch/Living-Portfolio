@@ -1,0 +1,19 @@
+{
+  "kind": "jobseeker", "look": "udaan", "colour": "subah",
+  "name": "Isha Barua",
+  "role": "Designer who makes hard forms easy to finish",
+  "about": "I sit next to people while they fill in forms, and I fix the place where they stop. Good design is often one question less.",
+  "location": "Guwahati", "email": "isha@living-portfolio.invalid",
+  "links": [{ "label": "LinkedIn", "url": "https://www.linkedin.com" }, { "label": "Behance", "url": "https://www.behance.net" }],
+  "skills": ["Interface design", "Research", "Prototyping", "Figma", "Writing", "HTML and CSS"],
+  "projects": [
+    { "title": "A bank form with 9 questions", "about": "The old form had 31. I asked the bank why each one was there, and most had no answer.", "tags": "Research, Figma", "link": "https://www.behance.net" },
+    { "title": "Bus pass on one screen", "about": "Students renew a bus pass while standing in the queue, with one hand.", "tags": "Prototyping, Interface design", "link": "https://www.behance.net" },
+    { "title": "Clinic signs", "about": "Colour lines on the floor that lead patients to the right room, in three languages.", "tags": "Research, Writing" }
+  ],
+  "work": [
+    { "title": "Product designer", "place": "A finance app", "dates": "2023 to now", "about": "- Design the sign-up and help screens\n- Test every change with five people first" },
+    { "title": "Design intern", "place": "A city studio", "dates": "2022", "about": "Drew icons and signs for two clinics." }
+  ],
+  "education": [{ "title": "Bachelor of Design", "place": "A design school", "dates": "2018 to 2022" }]
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "jobseeker",
+  "name": "Suresh Iyer",
+  "role": "Accounts manager, ready to be a finance controller",
+  "about": "I close books. Quickly and correctly.\nI have worked in audit and accounts since 2011. Today I lead a team of 7 at a food company, which has three plants.\nThe next job I want is finance controller.",
+  "location": "Coimbatore",
+  "email": "suresh.iyer@example.com",
+  "showPhone": false,
+  "links": [{ "label": "LinkedIn", "url": "https://example.com/linkedin" }],
+  "projects": [
+    { "title": "Month-end closing, from 12 days to 4", "about": "The books of our food company took 12 days to close.\nI wrote the steps on one sheet of paper and stuck it on the wall. Now the closing takes 4 days." },
+    { "title": "₹38 lakh in duplicate payments, found", "about": "In 2021 I found vendor payments that had been made twice. Together they came to ₹38 lakh." },
+    { "title": "From Tally to SAP Business One", "about": "In 2022 I moved the accounts of our food company out of Tally and into SAP Business One." },
+    { "title": "Cash flow forecast for 3 plants", "about": "I prepare the cash flow forecast for all three plants." }
+  ],
+  "carry": [
+    { "title": "Both sides of an audit", "about": "I began as an auditor and checked the books of more than 40 small companies. Now I am on the other side of the table, with the books that are checked." },
+    { "title": "A team of 7", "about": "We do the monthly closing, GST, TDS and the statutory audit together." },
+    { "title": "The daily entries", "about": "Before I led anyone, I did payables, receivables, bank reconciliation and export documents myself." }
+  ],
+  "work": [
+    { "title": "Accounts Manager", "place": "A food company in Coimbatore", "dates": "April 2018 to now", "about": "- Lead a team of 7\n- Monthly closing, GST, TDS and statutory audit\n- Cash flow forecast for 3 plants" },
+    { "title": "Senior Accountant", "place": "A textile company", "dates": "June 2014 to March 2018", "about": "- Payables and receivables\n- Bank reconciliation\n- Export documents" },
+    { "title": "Audit Assistant", "place": "A firm of chartered accountants", "dates": "July 2011 to May 2014", "about": "- Statutory and tax audit of more than 40 small companies" }
+  ],
+  "skills": ["SAP Business One", "Tally", "Advanced Excel", "GST", "TDS", "Cash flow forecasting", "Statutory audit", "Team leadership"],
+  "education": [
+    { "title": "CA Intermediate", "dates": "2013" },
+    { "title": "M.Com", "place": "Bharathiar University", "dates": "2011" }
+  ],
+  "titles": { "projects": "What else I changed", "carry": "What I bring to the next job", "work": "Where I worked" },
+  "order": ["projects", "about", "carry", "work", "skills", "education"],
+  "closing": "Ask me about your month-end",
+  "lang": "en",
+  "colour": "bottle"
+}

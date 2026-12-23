@@ -1,0 +1,18 @@
+{
+  "kind": "student",
+  "name": "Rohan Das",
+  "role": "Just finished Class 12. Looking for a part-time job in the evenings.",
+  "about": "I like work where I meet people and the day goes fast. I am free from 4 to 9 on weekdays, and all day on Sunday.\nI have not had a job yet, so here is what I have done instead.",
+  "titles": { "projects": "What I have done", "skills": "What I can do" },
+  "closing": "Call me for a trial day",
+  "location": "Guwahati",
+  "email": "rohan@living-portfolio.invalid",
+  "projects": [
+    { "title": "Tea stall at the school fest", "about": "Four of us sold tea and pakora for two days. I kept the money and the list of what to buy.\n- Counted the cash box every evening\n- Ran out of cups once, never again", "tags": "Handling cash, Talking to customers" },
+    { "title": "Maths help for two neighbours", "about": "I teach two Class 7 students at my kitchen table, three evenings a week.", "tags": "Explaining things, Being on time" },
+    { "title": "Posters for the football team", "about": "I made the match posters on my phone, and people started asking who made them.", "tags": "Canva" }
+  ],
+  "skills": ["Handling cash", "Talking to customers", "Explaining things", "Being on time", "Canva", "Assamese, Hindi and English"],
+  "education": [{ "title": "Class 12, Commerce", "place": "A school in Guwahati", "dates": "2026" }],
+  "certificates": [{ "title": "Basic computer course", "by": "A local computer centre" }]
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "creator", "look": "poster", "colour": "mela",
+  "name": "Kabir Rao",
+  "role": "I film street food and the people who cook it",
+  "about": "I spend one full day at every stall before I switch the camera on. That is why cooks tell me things they do not tell other people.",
+  "location": "Hyderabad", "email": "kabir@living-portfolio.invalid",
+  "links": [{ "label": "YouTube", "url": "https://www.youtube.com" }, { "label": "Instagram", "url": "https://www.instagram.com" }],
+  "skills": ["Filming", "Editing", "Colour", "Interviews", "Sound", "Hindi and Telugu"],
+  "projects": [
+    { "title": "The 4 am dosa man", "about": "An 11-minute film about a man who feeds bus drivers before sunrise.", "tags": "Filming, Interviews", "link": "https://www.youtube.com" },
+    { "title": "One rupee chai", "about": "A series of 12 Shorts about the last stalls that still sell chai in clay cups.", "tags": "Editing, Colour", "link": "https://www.youtube.com" },
+    { "title": "Haleem season", "about": "30 nights, 30 kitchens, one short film for each.", "tags": "Filming, Sound", "link": "https://www.youtube.com" }
+  ],
+  "work": [{ "title": "Video editor", "place": "A food magazine", "dates": "2023 to 2025", "about": "Edited two videos a week and trained a new editor." }]
+}

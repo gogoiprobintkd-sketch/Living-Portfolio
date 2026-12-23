@@ -1,0 +1,36 @@
+{
+  "kind": "business",
+  "name": "Shabnam Tailors",
+  "role": "Blouse, suit aur lehenga ki silai. Phool Gali, Patna",
+  "about": "Dukaan 2009 se hai. Hamari pehchaan: papa ki purani haath wali machine, kaali aur sunehri.",
+  "location": "Phool Gali, Patna",
+  "phone": "+91 00000 00000",
+  "showPhone": true,
+  "whatsapp": true,
+  "address": "Phool Gali, Patna\nPurane mandir ke saamne",
+  "hours": "Subah 10 se raat 8 baje tak\nSunday band",
+  "projects": [
+    { "title": "Blouse", "about": "Sabse zyada log blouse hi silwane aate hain. Gala, baazu aur rang chuniye, phir hume bhej dijiye.", "tags": "₹350 se" },
+    { "title": "Suit", "about": "Lambai aap batayein.", "tags": "₹500 se" },
+    { "title": "Lehenga", "about": "Ghera ghuma kar dekhiye.", "tags": "₹1500 se" },
+    { "title": "Fall pico", "about": "Saree ka kinara, pehanne ke liye taiyar." },
+    { "title": "Alteration", "about": "Dheela kapda fitting me." }
+  ],
+  "sections": [
+    {
+      "id": "vaada",
+      "title": "Hamara vaada",
+      "items": [
+        { "title": "Naap ghar par bhi", "about": "Phool Gali ke aas paas hum naap lene ghar aa jaate hain." },
+        { "title": "Blouse 3 din me", "about": "Aam silai me teen din lagte hain." },
+        { "title": "Urgent blouse 1 din me", "about": "Jaldi ho to ₹100 extra." },
+        { "title": "Fitting theek nahi? Free me theek", "about": "Kapda wapas laaiye. Theek karne ka paisa nahi lagega." }
+      ]
+    }
+  ],
+  "titles": { "projects": "Kya silte hain", "visit": "Kahan aur kab" },
+  "order": ["projects", "vaada", "visit"],
+  "closing": "Kuch silwana hai? Message kijiye",
+  "lang": "hi-Latn",
+  "colour": "rani"
+}

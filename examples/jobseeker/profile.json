@@ -1,0 +1,20 @@
+{
+  "kind": "jobseeker", "look": "raat", "colour": "violet",
+  "name": "Arjun Mehta",
+  "role": "Frontend developer who likes slow pages made fast",
+  "about": "I build interfaces that work on old phones and weak networks. In my last job I worked on a booking page used by clinics in small towns.",
+  "location": "Pune", "email": "arjun@living-portfolio.invalid", "phone": "+91 00000 00000",
+  "links": [{ "label": "GitHub", "url": "https://github.com" }, { "label": "LinkedIn", "url": "https://www.linkedin.com" }],
+  "skills": ["React", "TypeScript", "CSS", "Node.js", "Testing", "Accessibility", "PostgreSQL", "Git", "Figma", "Web performance"],
+  "projects": [
+    { "title": "Clinic queue screen", "about": "A waiting room screen that keeps working when the internet stops and catches up later.", "tags": "React, TypeScript, Testing", "link": "https://github.com" },
+    { "title": "Tiny charts", "about": "A small chart library for dashboards. It draws with plain SVG and needs no other package.", "tags": "TypeScript, Accessibility", "link": "https://github.com" },
+    { "title": "Train seat finder", "about": "Finds two free seats next to each other across a whole train.", "tags": "Node.js, PostgreSQL, React" }
+  ],
+  "work": [
+    { "title": "Frontend developer", "place": "A health software company", "dates": "June 2024 to now", "about": "- Rebuilt the booking page so it opens on slow networks\n- Wrote the first tests the team had\n- Helped two interns ship their first feature" },
+    { "title": "Web intern", "place": "A design studio", "dates": "January to May 2024", "about": "Built landing pages from Figma files." }
+  ],
+  "education": [{ "title": "B.Sc. in Information Technology", "place": "A college in Pune", "dates": "2021 to 2024" }],
+  "certificates": [{ "title": "Web accessibility basics", "by": "Online course" }]
+}

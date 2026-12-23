@@ -1,0 +1,16 @@
+{
+  "kind": "student", "look": "khidki", "colour": "tea",
+  "name": "Ritu Saikia",
+  "role": "Second-year computer science student who builds small tools for her hostel",
+  "about": "I study in Guwahati and learn by fixing things around me. My first app settled the washing machine queue in our hostel.\nI am looking for a summer internship in web development.",
+  "location": "Guwahati, Assam", "email": "ritu@living-portfolio.invalid",
+  "links": [{ "label": "GitHub", "url": "https://github.com" }, { "label": "LinkedIn", "url": "https://www.linkedin.com" }],
+  "skills": ["JavaScript", "Python", "HTML and CSS", "SQL", "Git", "Figma"],
+  "projects": [
+    { "title": "Washing machine queue", "about": "A web page where hostel students book a 40-minute slot.\n- Shows whose turn is next\n- Sends a reminder 5 minutes before\nI wrote it after waiting two hours on a Sunday.", "tags": "JavaScript, SQL", "link": "https://github.com" },
+    { "title": "Flood level notebook", "about": "Reads the public river levels every morning and draws them as one simple chart, so my family can check them quickly.", "tags": "Python", "link": "https://github.com" },
+    { "title": "Mess menu voting", "about": "Students vote for next week's menu and the cook gets a printed list.", "tags": "JavaScript, Figma" }
+  ],
+  "education": [{ "title": "B.Tech in Computer Science", "place": "A college in Guwahati", "dates": "2025 to 2029" }],
+  "certificates": [{ "title": "Python for beginners", "by": "Online course" }]
+}

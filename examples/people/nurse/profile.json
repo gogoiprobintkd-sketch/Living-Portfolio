@@ -1,0 +1,31 @@
+{
+  "kind": "jobseeker",
+  "name": "Meera Thomas",
+  "role": "ICU staff nurse from Kerala, applying to hospitals in Ireland",
+  "about": "I have been a nurse since 2018, and I have worked in intensive care since 2020. I look after patients on ventilators, with arterial lines and on CRRT.\nI also teach. In 2024 I trained 14 new nurses on ventilator care.",
+  "location": "Kochi, Kerala, India",
+  "email": "meera.thomas@example.com",
+  "showPhone": false,
+  "work": [
+    { "title": "Staff Nurse, Medical ICU", "place": "A hospital in Kochi", "dates": "July 2020 to now", "about": "- 22-bed medical ICU, one nurse for every two patients (1:2)\n- Ventilator care, arterial lines and CRRT (continuous renal replacement therapy)\n- Infection control link nurse for the unit since 2023" },
+    { "title": "Staff Nurse, General Ward", "place": "A hospital in Thrissur", "dates": "August 2018 to June 2020", "about": "- 36-bed medical ward\n- Medication rounds\n- Admissions, and teaching patients before they went home" }
+  ],
+  "projects": [
+    { "title": "Ventilator care for 14 new nurses", "about": "In 2024 I trained 14 new nurses on ventilator care. I made the checklist for it myself." }
+  ],
+  "sections": [
+    { "id": "registration", "title": "Registration", "items": [{ "title": "NMBI, Nursing and Midwifery Board of Ireland", "note": "Applied", "about": "I have applied and I am waiting for the decision." }] },
+    { "id": "languages", "title": "Languages", "items": [{ "title": "Malayalam" }, { "title": "English" }, { "title": "Hindi" }] }
+  ],
+  "certificates": [
+    { "title": "IELTS Academic 7.5", "by": "2026" },
+    { "title": "ACLS, Advanced Cardiovascular Life Support", "by": "2025" },
+    { "title": "BLS, Basic Life Support", "by": "2025" }
+  ],
+  "skills": ["Ventilator care", "CRRT", "Arterial line monitoring", "Infection control", "Patient and family teaching"],
+  "education": [{ "title": "B.Sc. Nursing", "place": "Kerala University of Health Sciences", "dates": "2014 to 2018" }],
+  "titles": { "about": "About me", "work": "Where I have worked", "projects": "What I taught" },
+  "order": ["about", "work", "projects", "registration", "certificates", "skills", "education", "languages"],
+  "closing": "Tell me about your ward",
+  "lang": "en"
+}

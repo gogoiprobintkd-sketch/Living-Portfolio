@@ -1,0 +1,31 @@
+{
+  "kind": "student",
+  "name": "Riya Sharma",
+  "role": "I want a part-time job in a cafe or a bookstore in Shillong. Free after 5 on weekdays, and all weekend.",
+  "about": "I just passed Class 12. I have not had a job yet, so here is what I have done instead.",
+  "location": "Shillong",
+  "email": "riya.reads@example.com",
+  "projects": [
+    { "title": "The tea counter at the school fest", "about": "I ran the tea and snacks counter two years in a row. On one day we served 300 cups.\nA friend and I handled the cash. At the end, nothing was missing." },
+    { "title": "My small brother, until 5", "about": "I look after him in the evenings until 5. After that, I can be at your counter." }
+  ],
+  "sections": [
+    { "id": "notes", "title": "Notes I leave in library books", "about": "When I finish a library book, I write a one-line review on a sticky note and leave it inside for the next reader.", "items": [
+      { "title": "Cried on the bus. 10/10." },
+      { "title": "Page 212. You're welcome." },
+      { "title": "The dog lives." },
+      { "title": "Skip the prologue, trust me." }
+    ] },
+    { "id": "books", "title": "41 books this year", "about": "Ask me what to read next. I will have an opinion." },
+    { "id": "hours", "title": "When I can work", "items": [
+      { "title": "Monday to Friday", "about": "After 5 pm" },
+      { "title": "Saturday and Sunday", "about": "All day" }
+    ] }
+  ],
+  "skills": ["Serving at a busy counter", "Handling cash", "Telling you what to read", "English", "Hindi", "Nepali"],
+  "education": [{ "title": "Class 12, Commerce", "place": "A school in Shillong", "dates": "2026" }],
+  "titles": { "about": "Hello", "projects": "What I have looked after", "skills": "What I can do", "education": "School" },
+  "order": ["about", "projects", "notes", "books", "skills", "education", "hours"],
+  "closing": "Leave me a note",
+  "lang": "en"
+}

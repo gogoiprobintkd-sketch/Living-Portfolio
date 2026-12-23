@@ -1,0 +1,76 @@
+{
+  "kind": "switcher",
+  "look": "saaf",
+  "colour": "cobalt",
+  "name": "Arjun Das",
+  "role": "I fix internet and router problems by phone, and set up computers and Wi-Fi",
+  "about": "I help home customers get their internet and routers working again, by phone. In 2026 I also set up 12 computers and the Wi-Fi at my uncle's coaching centre, and earned the Google IT Support Certificate.",
+  "location": "Kolkata",
+  "email": "arjun.das@example.com",
+  "projects": [
+    {
+      "title": "12 computers and the Wi-Fi for a coaching centre",
+      "about": "My uncle runs a coaching centre. In 2026 I set up its 12 computers and the Wi-Fi."
+    },
+    {
+      "title": "A one-page guide to router resets",
+      "about": "I wrote a one-page guide for resetting routers. My whole team uses it now."
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Google IT Support Certificate",
+      "by": "Google",
+      "dates": "2026"
+    }
+  ],
+  "carry": [
+    {
+      "title": "Calm, call after call",
+      "about": "I take about 60 calls a day. When a caller is angry, I stay calm."
+    }
+  ],
+  "work": [
+    {
+      "title": "Customer Support Associate",
+      "place": "Internet support call centre",
+      "dates": "March 2022 to now",
+      "about": "Internet and router support for home customers, by phone."
+    },
+    {
+      "title": "Counter Staff",
+      "place": "A cafe in Kolkata",
+      "dates": "June 2020 to February 2022"
+    }
+  ],
+  "skills": [
+    "Troubleshooting",
+    "Windows",
+    "Customer service",
+    "Router support",
+    "Wi-Fi setup",
+    "Computer setup"
+  ],
+  "education": [
+    {
+      "title": "B.Com",
+      "place": "University of Calcutta",
+      "dates": "2017 to 2020"
+    }
+  ],
+  "titles": {
+    "projects": "What I set up and wrote",
+    "certificates": "Certificate",
+    "carry": "How I am on a call",
+    "work": "Where I have worked"
+  },
+  "order": [
+    "about",
+    "projects",
+    "certificates",
+    "carry",
+    "work",
+    "skills",
+    "education"
+  ]
+}

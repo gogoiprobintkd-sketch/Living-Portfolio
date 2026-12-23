@@ -1,0 +1,44 @@
+{
+  "kind": "creator",
+  "name": "Ali Hardware",
+  "role": "Paint, pipe, tala, bijli ka saaman. 5 km tak ghar pahunchana free.",
+  "about": "Papa ne ye dukaan 1998 me shuru ki thi.\nAaj bhi Purana Bazaar me Bank ke samne khulti hai.",
+  "location": "Purana Bazaar, Guwahati",
+  "phone": "+91 00000 00000",
+  "showPhone": true,
+  "links": [
+    { "label": "WhatsApp karo", "url": "https://wa.me/910000000000" },
+    { "label": "Map pe Purana Bazaar dekho", "url": "https://www.google.com/maps/search/?api=1&query=Guwahati" }
+  ],
+  "projects": [
+    { "title": "Paint", "about": "Sabse zyada yahi bikta hai. Dabba dabao, dukaan ki deewar us rang ki ho jayegi." },
+    { "title": "Pipe", "about": "Paint ke saath ye bhi sabse zyada jaata hai. Beech ka mod ghumao aur pipe jod do." },
+    { "title": "Tala chabi", "about": "Ghar ka ho ya dukaan ka. Chabi lagao, khol ke dekho." },
+    { "title": "Bijli ka saaman", "about": "Ghar ki bijli ka saaman yahin milega. Batti band karke dekho, poora page andhera ho jayega." },
+    { "title": "Nut bolt", "about": "Chhoti cheez hai, par iske bina kaam ruk jaata hai. Dabate raho, nut kasta jayega." },
+    { "title": "Plumbing", "about": "Upar se jo pipe aa raha hai, wo yahan khatam hota hai. Nal kholo, balti bhar jayegi." }
+  ],
+  "sections": [
+    {
+      "id": "vaada",
+      "title": "Hamara vaada",
+      "items": [
+        { "title": "7 din", "about": "Saaman galat nikla? 7 din ke andar le aao, badal denge." },
+        { "title": "5 km", "about": "Dukaan se 5 km tak ghar pahuncha dete hain. Iska paisa nahi lagta." },
+        { "title": "Mistri", "about": "Plumber ya electrician chahiye? Bharose wale ka number hum de denge." }
+      ]
+    },
+    {
+      "id": "kahan",
+      "title": "Kahan aur kab",
+      "items": [
+        { "title": "Bank ke samne", "about": "Purana Bazaar, Guwahati" },
+        { "title": "Subah 8 se raat 8:30", "about": "Friday ko dopahar 1 se 2:30 band" }
+      ]
+    }
+  ],
+  "titles": { "projects": "Kya milega", "about": "1998 se" },
+  "order": ["projects", "vaada", "about"],
+  "closing": "Kya chahiye? Parchi banao.",
+  "lang": "hi-Latn"
+}

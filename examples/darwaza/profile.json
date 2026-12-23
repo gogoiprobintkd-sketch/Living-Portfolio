@@ -1,0 +1,56 @@
+{
+  "kind": "creator",
+  "look": "darwaza",
+  "colour": "gulaabi",
+  "name": "Tara Menon",
+  "role": "I build small worlds for mobile games",
+  "about": "I start with one question: what will the player tell a friend tomorrow? Then I draw, build and test until there is a good answer.",
+  "location": "Bengaluru",
+  "email": "tara@living-portfolio.invalid",
+  "links": [
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com"
+    },
+    {
+      "label": "itch.io",
+      "url": "https://itch.io"
+    }
+  ],
+  "skills": [
+    "Game design",
+    "Blender",
+    "Unity",
+    "Level design",
+    "Pixel art",
+    "Sound"
+  ],
+  "projects": [
+    {
+      "title": "Monsoon Runner",
+      "about": "A running game where the rain changes the road every time you play.",
+      "tags": "Unity, Level design",
+      "link": "https://itch.io"
+    },
+    {
+      "title": "The Last Lamp",
+      "about": "A quiet puzzle about a lighthouse keeper with one lamp and nine ships.",
+      "tags": "Blender, Sound",
+      "link": "https://itch.io"
+    },
+    {
+      "title": "Auto Rickshaw 1999",
+      "about": "Drive through a city made only of memories. Made in 48 hours at a game jam.",
+      "tags": "Pixel art, Unity",
+      "link": "https://itch.io"
+    }
+  ],
+  "work": [
+    {
+      "title": "Level designer",
+      "place": "A mobile game studio",
+      "dates": "2023 to now",
+      "about": "- Design levels and test them with new players each week"
+    }
+  ]
+}

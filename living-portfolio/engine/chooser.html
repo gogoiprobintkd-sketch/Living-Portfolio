@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose your look</title>
+<style>/*FONTS*/
+*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;display:grid;grid-template-columns:330px 1fr;background:#2a0b45;color:#fff;font:500 1rem/1.4 'Anek Latin',sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
+aside{padding:26px 18px;overflow:auto;display:flex;flex-direction:column;gap:6px}
+h1{font-size:2rem;line-height:1;font-weight:800;font-stretch:115%;margin:0 8px 14px}
+.look{display:block;width:100%;text-align:left;padding:13px 14px;border-radius:12px;transition:background .15s}.look:hover{background:#3d1662}.look[aria-pressed=true]{background:#fff;color:#2a0b45}
+.look b{display:block;font-size:1.28rem;font-weight:700;line-height:1.15}.look span{display:block;opacity:.85;font-size:.96rem}
+.pick{margin-top:auto;padding:18px 8px 0}.cols{display:flex;gap:10px;margin:8px 0 18px}.cols button{width:46px;height:46px;border-radius:50%;border:3px solid #2a0b45;box-shadow:0 0 0 2px #7d56a3}.cols button[aria-pressed=true]{box-shadow:0 0 0 4px #ffc93c}
+.say{background:#ffc93c;color:#2a0b45;border-radius:12px;padding:13px 16px;width:100%;font-weight:700;text-align:left}.say small{display:block;font-size:.9rem;font-weight:500}
+.view{padding:16px 16px 16px 0;display:grid;grid-template-rows:auto 1fr;gap:10px;min-width:0;justify-items:center}.size{justify-self:end}.size button{padding:6px 14px;border-radius:8px}.size [aria-pressed=true]{background:#fff;color:#2a0b45}
+iframe{width:100%;height:100%;border:0;border-radius:14px;background:#fff}.phone iframe{width:390px;max-width:100%}
+@media(max-width:800px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{padding:12px;display:block}h1{font-size:1.3rem;margin:0 4px 8px}.list{display:flex;overflow:auto;gap:4px}.look{width:auto;padding:8px 14px;flex:none}.look span,.size{display:none}.pick{display:flex;gap:14px;align-items:center;padding:10px 4px 0}.pick p{display:none}.cols{margin:0;gap:7px}.cols button{width:32px;height:32px}.say{padding:8px 12px}.view{padding:0;display:block}iframe{border-radius:0}}
+</style>
+</head>
+<body>
+<aside><h1>Choose your look</h1><div class="list"></div><div class="pick"><p style="margin:0">Colour: <span id="cname"></span></p><div class="cols"></div><button class="say" type="button"></button><p style="margin:14px 2px 0;font-size:.98rem">Does none of these feel like you? Tell your AI: <b>make a look only for me</b>.</p></div></aside>
+<div class="view"><div class="size"><button type="button" aria-pressed="true">Computer</button><button type="button" aria-pressed="false">Phone</button></div><iframe title="Your site in this look"></iframe></div>
+<script>
+const LOOKS = /*LOOKS*/[];
+const $ = (s) => document.querySelector(s), frame = $('iframe'), list = $('.list'), cols = $('.cols'), say = $('.say');
+let look, colour;
+function show(l, c) {
+  look = l; colour = c || l.colours[0];
+  [...list.children].forEach((b, i) => b.setAttribute('aria-pressed', LOOKS[i] === l));
+  cols.replaceChildren(...l.colours.map((x) => { const b = document.createElement('button'); b.type = 'button'; b.title = x.name; b.setAttribute('aria-label', x.name); b.setAttribute('aria-pressed', x === colour); b.style.background = `linear-gradient(135deg,${x.swatch[0]} 50%,${x.swatch[1]} 50%)`; b.onclick = () => show(l, x); return b; }));
+  $('#cname').textContent = colour.name;
+  frame.src = `${l.id}-${colour.id}.html`;
+  say.innerHTML = `Tell your AI: ${l.name}, ${colour.name}<small>Press to copy</small>`;
+}
+LOOKS.forEach((l) => { const b = document.createElement('button'); b.className = 'look'; b.type = 'button'; b.innerHTML = `<b>${l.name}</b><span>${l.line}</span>`; b.onclick = () => show(l); list.append(b); });
+say.onclick = async () => { const t = `I choose ${look.name}, ${colour.name}`; try { await navigator.clipboard.writeText(t); say.querySelector('small').textContent = 'Copied. Paste it to your AI.'; } catch { say.querySelector('small').textContent = 'Write this to your AI: ' + t; } };
+document.querySelectorAll('.size button').forEach((b, i, all) => { b.onclick = () => { all.forEach((o) => o.setAttribute('aria-pressed', o === b)); $('.view').classList.toggle('phone', i === 1); }; });
+show(LOOKS[0]);
+</script>
+</body>
+</html>

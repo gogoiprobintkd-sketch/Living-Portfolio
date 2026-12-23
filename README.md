@@ -121,6 +121,11 @@ node living-portfolio/build.mjs my-portfolio --look raat --colour ruby
 
 The tests check all 32 combinations of look and colour for readable text, safe links and missing details. Run them with `node test/test.mjs`. In eight trial runs, fresh Claude helpers used the skill for seven invented people, and the skill was corrected after each round. It has not been tried by strangers with real lives yet, and phones were tried as phone-sized screens on a computer. Other AI tools have not been tried yet. If you try one, tell us in the issues how it went.
 
+## Contributors
+
+- **[Probin](https://github.com/gogoiprobintkd-sketch)**, curious digital asset creator: idea, direction, decisions and the final say on every design
+- **[Claude](https://github.com/claude)** by Anthropic: code, designs, writing and tests
+
 ## Licence
 
 [CC BY 4.0](LICENSE) by Probin Gogoi, made with Claude. Use it for anything, also paid work, and give credit when you share the skill. Your portfolio is your own. The small "Made with" line at the bottom can be turned off. The fonts have their own open licence. The photo of Probin and the pictures in `examples/probin` are not part of this licence.

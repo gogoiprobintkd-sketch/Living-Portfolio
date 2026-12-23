@@ -1,5 +1,7 @@
 # Living Portfolio
 
+**[See all three free skills](https://gogoiprobintkd-sketch.github.io/)**: animation styles, Vibe Co-Driver and Living Portfolio.
+
 [![Seven portfolios made with Living Portfolio: a fair, a sewing machine, backwaters at sunrise, a beast of sticky notes, a shop shutter, a fountain pen and a bold cover](images/people.jpg)](https://gogoiprobintkd-sketch.github.io/Living-Portfolio/)
 
 **[Open the live page](https://gogoiprobintkd-sketch.github.io/Living-Portfolio/)** to walk through all of them, or type your own name into a ready look.

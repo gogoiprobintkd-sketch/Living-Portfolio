@@ -3,89 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Living Portfolio: give your AI a resume, get a website that moves</title>
-<meta name="description" content="A free skill for AI agents. It turns a resume, a LinkedIn PDF or a chat into an animated portfolio website.">
+<title>Living Portfolio: your resume is asleep. Wake it up.</title>
+<meta name="description" content="A free skill for your AI. Give it your resume, and get a portfolio website that moves and looks like nobody else's.">
 <meta property="og:title" content="Living Portfolio">
-<meta property="og:description" content="Give your AI a resume. Get a website that moves.">
+<meta property="og:description" content="Your resume is asleep. Wake it up. A free skill for your AI.">
 <meta property="og:image" content="https://gogoiprobintkd-sketch.github.io/Living-Portfolio/images/people.jpg">
-<meta name="theme-color" content="#2a0b45">
-<style>
-@font-face{font-family:Anek;src:url(living-portfolio/engine/fonts/anek-latin-latin.woff2) format('woff2');font-weight:400 800;font-stretch:75% 125%;font-display:swap}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#2a0b45;color:#fff;font:500 1.12rem/1.5 Anek,sans-serif}
-h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}button,input,select{font:inherit}button{cursor:pointer;border:0}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:#ffc93c}:focus-visible{outline:3px solid #ffc93c;outline-offset:3px}
-header,.try{padding:clamp(28px,4vw,56px) clamp(18px,4vw,60px) 26px;display:grid;grid-template-columns:1.5fr 1fr;gap:24px 60px;align-items:end;max-width:none}.try{padding-top:clamp(80px,10vw,150px)}
-header p{font-size:1.25rem;max-width:34ch}
-.show{padding:0 clamp(10px,2.4vw,36px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,24px)}
-.card{text-decoration:none;display:grid;align-content:start}.card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px;margin-bottom:12px;transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}.card:hover img,.card:focus-visible img{transform:translateY(-6px) rotate(-.6deg)}.card b{font-size:1.4rem;line-height:1.15}.card span{color:#e0cdf0;max-width:36ch}.card.big{grid-column:1/-1}.card.big img{border-radius:20px;max-height:86vh;object-position:50% 40%}.card.big b{font-size:clamp(1.6rem,2.6vw,2.4rem)}.card.big span{max-width:60ch}
-h1{font-size:clamp(2.7rem,6.6vw,6.2rem);line-height:.9;font-weight:800;font-stretch:112%;letter-spacing:-.03em;text-wrap:balance}
-.ask{display:grid;gap:8px}.ask label{font-weight:700;font-size:1.25rem}
-.ask input{width:100%;border:0;border-radius:12px;padding:16px 18px 12px;background:#ffc93c;color:#2a0b45;font-weight:700;font-size:1.6rem}
-.kinds{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.kinds button,.tabs button,.dots button{background:none;color:#fff}.kinds button{padding:7px 14px 5px;border-radius:99px;box-shadow:inset 0 0 0 2px #754c9c}.kinds [aria-pressed=true]{background:#fff;color:#2a0b45;box-shadow:none}
-.stage{padding:0 clamp(10px,2.4vw,36px)}
-.tabs{display:flex;gap:4px;overflow:auto;align-items:end;padding:0 14px;scrollbar-width:none}.tabs button{padding:13px 22px 9px;font-weight:700;font-size:1.25rem;border-radius:14px 14px 0 0;flex:none;transition:background .15s}.tabs button:hover{background:#46206a}.tabs [aria-selected=true],.tabs [aria-selected=true]:hover{background:#fff;color:#2a0b45}
-.frame{background:#fff;border-radius:18px;padding:10px;color:#2a0b45}.frame iframe{display:block;width:100%;height:min(82vh,860px);border:0;border-radius:10px;background:#eee}
-.under{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 8px 4px}.dots{display:flex;gap:9px}.dots button{width:34px;height:34px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 4px #d8c9e6}.dots [aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 5px #2a0b45}
-section{padding:clamp(70px,9vw,130px) clamp(18px,4vw,60px) 0;max-width:1300px;margin:auto}
-h2{font-size:clamp(2rem,4.6vw,3.9rem);line-height:.98;font-weight:800;font-stretch:108%;letter-spacing:-.025em;max-width:18ch}
-.start{display:grid;grid-template-columns:1fr 1.15fr;gap:30px 70px;align-items:start}
-.say{background:#ffc93c;color:#2a0b45;border-radius:18px;padding:26px 28px;font-size:1.25rem;line-height:1.45;font-weight:600;overflow-wrap:anywhere}.say button{display:block;margin-top:18px;background:#2a0b45;color:#fff;border-radius:10px;padding:12px 20px 9px;font-weight:700}
-.start p+p{margin-top:.8em}.start>div:first-child p{margin-top:20px;max-width:46ch}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin-top:44px}.steps li{counter-increment:s}.steps li::before{content:counter(s);display:block;font-size:3.4rem;line-height:1;font-weight:800;color:#ffc93c}.steps h3,.who h3{font-size:1.4rem;line-height:1.2;font-weight:700;margin-bottom:4px}
-.who{display:grid;grid-template-columns:repeat(2,1fr);gap:0 70px;margin-top:36px}.who li{padding:24px 0;border-top:2px solid #55307a}
-footer{padding:clamp(80px,10vw,140px) clamp(18px,4vw,60px) 40px;max-width:1300px;margin:auto}footer p{max-width:70ch}footer p+p{margin-top:12px}
-@media(max-width:860px){header,.try,.start,.who{grid-template-columns:1fr}.show{grid-template-columns:1fr 1fr}.card b{font-size:1.15rem}.card span{font-size:1rem;line-height:1.35}.steps{grid-template-columns:1fr 1fr}.tabs button{padding:10px 15px 7px;font-size:1.1rem}.frame{padding:5px}.frame iframe{height:74vh}}
-@media(max-width:480px){.steps{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+<meta name="theme-color" content="#00535c">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="gallery/front.css">
 </head>
 <body>
-<header>
-<h1>Give your AI a resume. Get a website that moves.</h1>
-<p>Living Portfolio is a free skill for your AI. It asks what you do, finds the words, and makes a site that nobody else has.</p>
-</header>
+<header class="bar"><a href="#top">Living Portfolio</a><nav aria-label="Page"><a href="#who">Who it is for</a><a href="#how">How to use it</a><a href="#try">Try your name</a></nav><a class="get" href="https://github.com/gogoiprobintkd-sketch/Living-Portfolio">Get it free</a></header>
 <main>
-<div class="show">
-<a class="card big" href="examples/probin/site/index.html"><img src="images/people/probin.jpg" alt="" width="1440" height="900"><b>Probin, curious digital asset creator</b><span>An evening fair. The films play in a tent, the animation styles ride a giant wheel, and skills are balloons to pop.</span></a>
-<a class="card" href="examples/people/tailor/site/index.html"><img src="images/people/tailor.jpg" alt="" width="960" height="600" loading="lazy"><b>Tailor in Patna</b><span>Turn the wheel and it sews a flower for every year. Design a blouse and send it on WhatsApp.</span></a>
-<a class="card" href="examples/people/nurse/site/index.html"><img src="images/people/nurse.jpg" alt="" width="960" height="600" loading="lazy"><b>ICU nurse</b><span>Each lily leaf is a bed. The 14 nurses she trained row behind her.</span></a>
-<a class="card" href="examples/people/school/site/index.html"><img src="images/people/school.jpg" alt="" width="960" height="600" loading="lazy"><b>Just finished school</b><span>"I have nothing to put." 300 cups of tea and 41 books later, a beast made of her sticky notes.</span></a>
-<a class="card" href="examples/people/hardware/site/index.html"><img src="images/people/hardware.jpg" alt="" width="960" height="600" loading="lazy"><b>Hardware shop</b><span>The shutter follows the opening hours. Water runs down the page, and the order goes to WhatsApp.</span></a>
-<a class="card" href="examples/people/accountant/site/index.html"><img src="images/people/accountant.jpg" alt="" width="960" height="600" loading="lazy"><b>Accountant, 15 years</b><span>A pen shows how month-end closing went from 12 days to 4.</span></a>
-<a class="card" href="examples/people/callcentre/site/index.html"><img src="images/people/callcentre.jpg" alt="" width="960" height="600" loading="lazy"><b>Interview tomorrow</b><span>A ready look with one touch of his own: a switch that brings 12 computers online.</span></a>
-</div>
-<div class="try"><h2>Or start from a ready look</h2>
-<div class="ask"><label for="name">Try it with your name</label><input id="name" maxlength="40" autocomplete="off" value="Arjun Mehta"><div class="kinds" role="group" aria-label="Who are you?"></div></div></div>
-<div class="stage"><div class="tabs" role="tablist" aria-label="Looks"></div><div class="frame"><iframe title="A sample portfolio"></iframe><div class="under"><span class="line"></span><div class="dots" role="group" aria-label="Colour"></div></div></div></div>
-<section class="start"><div><h2>Start with one message</h2><p>Paste this to an AI that can work with files on your computer, such as Claude Code, Codex, Cursor, Gemini CLI or Antigravity. You need <a href="https://nodejs.org">Node.js</a>.</p><p>Then give it your resume, your LinkedIn PDF, or just write about yourself.</p></div>
-<div class="say"><span id="say">Download https://github.com/gogoiprobintkd-sketch/Living-Portfolio, read AGENTS.md in it, and make my portfolio website. Ask me what you need.</span><button type="button">Copy the message</button></div></section>
-<section><h2>What happens next</h2><ol class="steps"><li><h3>You share</h3><p>Resume, LinkedIn PDF or chat. Photo, contact and links are your choice.</p></li><li><h3>It asks</h3><p>A few questions about the work you are proud of. It is told never to make facts up.</p></li><li><h3>You choose</h3><p>Eight ready looks with your own details, or a new design made only for you.</p></li><li><h3>It builds</h3><p>It adds one touch that is only yours, checks phone and computer, and helps you put it online.</p></li></ol></section>
-<section><h2>It fits what you do</h2><ul class="who"><li><h3>Not sure what to write?</h3><p>It explains what a portfolio is, plans the order with you and helps you find the words.</p></li><li><h3>Want something completely different?</h3><p>Tell it how your site should feel. <a href="examples/own-look/site/index.html">This one is a tiffin box</a>, made for a school leaver.</p></li><li><h3>Shop, workshop, salon</h3><p>What you sell, when you are open, the way to you, and a button to order on WhatsApp.</p></li><li><h3>Office, nurse, teacher</h3><p>Your strongest result becomes something people can try. Licences and tests stand where a strict reader looks first.</p></li><li><h3>Photographers, marketers, freelancers</h3><p>Pictures to swipe, results, services, prices, kind words. You decide the parts and their names.</p></li><li><h3>Student</h3><p>College projects and small things you made come first, not the jobs you have not had yet.</p></li><li><h3>Creator</h3><p>The work leads. YouTube videos play inside the site.</p></li><li><h3>Job seeker</h3><p>Experience first, and one look prints as a clean resume.</p></li><li><h3>Switching careers</h3><p>It shows what your old career gives to the new one.</p></li></ul></section>
+<section id="top" class="show"><div class="pin">
+  <div class="backs" aria-hidden="true"></div>
+  <div class="sheet" aria-hidden="true"><div class="slot"></div><div class="lines"></div></div>
+  <div class="person"><img src="gallery/probin.webp" width="900" height="1200" alt="Probin, who made Living Portfolio"><div class="shirt"></div>
+    <svg class="stitch" viewBox="0 0 900 1200" aria-hidden="true"><defs><mask id="sewn" maskUnits="userSpaceOnUse" x="-60" y="-60" width="1020" height="1320"><path class="reveal" pathLength="1" d="M0,1199 0,1185 0,1171 0,1157 0,1143 0,1129 0,1115 0,1101 0,1087 0,1073 0,1059 11,1047 18,1033 27,1019 37,1005 49,991 61,977 72,963 86,949 100,938 114,930 128,924 142,917 156,910 170,904 184,898 198,892 212,886 226,879 240,872 254,866 268,860 282,854 296,846 310,839 323,829 319,815 305,801 292,787 281,773 272,759 264,745 258,731 253,717 249,703 241,689 231,675 225,661 219,647 213,633 207,619 203,605 201,591 199,577 198,563 201,549 210,535 214,521 211,507 206,493 202,479 197,465 192,451 187,437 176,423 168,409 160,395 148,382 143,368 143,354 146,340 148,326 138,312 133,298 134,284 140,270 151,256 158,242 162,228 171,214 179,200 192,187 206,179 220,176 234,169 248,158 261,147 272,133 286,119 300,110 314,103 328,97 342,101 356,105 370,110 384,109 398,102 411,93 421,79 435,71 449,77 463,90 477,98 491,92 505,89 519,95 533,102 547,103 561,106 575,115 589,129 600,143 614,151 627,143 640,131 654,136 662,150 665,164 665,178 662,192 673,201 687,209 701,214 715,213 728,224 733,238 732,252 726,266 718,280 719,294 726,308 731,322 733,336 733,350 726,364 716,378 710,392 704,406 703,420 702,434 701,448 701,462 711,475 724,489 733,503 737,517 740,531 742,545 742,559 739,573 736,587 730,601 724,615 718,629 709,643 699,657 685,670 676,684 673,698 670,712 665,726 660,740 657,754 657,768 659,782 666,796 680,804 694,814 708,821 722,829 736,837 750,844 764,850 778,856 792,862 806,868 820,875 834,882 848,890 862,898 876,905 890,911 899,918 899,932 899,946 899,960 899,974 899,988 899,1002 899,1016 899,1030 899,1044 899,1058 899,1072 899,1086 899,1100 899,1114 899,1128 899,1142 899,1156 899,1170 899,1184 899,1198"/></mask></defs><path class="thread" mask="url(#sewn)" d="M0,1199 0,1185 0,1171 0,1157 0,1143 0,1129 0,1115 0,1101 0,1087 0,1073 0,1059 11,1047 18,1033 27,1019 37,1005 49,991 61,977 72,963 86,949 100,938 114,930 128,924 142,917 156,910 170,904 184,898 198,892 212,886 226,879 240,872 254,866 268,860 282,854 296,846 310,839 323,829 319,815 305,801 292,787 281,773 272,759 264,745 258,731 253,717 249,703 241,689 231,675 225,661 219,647 213,633 207,619 203,605 201,591 199,577 198,563 201,549 210,535 214,521 211,507 206,493 202,479 197,465 192,451 187,437 176,423 168,409 160,395 148,382 143,368 143,354 146,340 148,326 138,312 133,298 134,284 140,270 151,256 158,242 162,228 171,214 179,200 192,187 206,179 220,176 234,169 248,158 261,147 272,133 286,119 300,110 314,103 328,97 342,101 356,105 370,110 384,109 398,102 411,93 421,79 435,71 449,77 463,90 477,98 491,92 505,89 519,95 533,102 547,103 561,106 575,115 589,129 600,143 614,151 627,143 640,131 654,136 662,150 665,164 665,178 662,192 673,201 687,209 701,214 715,213 728,224 733,238 732,252 726,266 718,280 719,294 726,308 731,322 733,336 733,350 726,364 716,378 710,392 704,406 703,420 702,434 701,448 701,462 711,475 724,489 733,503 737,517 740,531 742,545 742,559 739,573 736,587 730,601 724,615 718,629 709,643 699,657 685,670 676,684 673,698 670,712 665,726 660,740 657,754 657,768 659,782 666,796 680,804 694,814 708,821 722,829 736,837 750,844 764,850 778,856 792,862 806,868 820,875 834,882 848,890 862,898 876,905 890,911 899,918 899,932 899,946 899,960 899,974 899,988 899,1002 899,1016 899,1030 899,1044 899,1058 899,1072 899,1086 899,1100 899,1114 899,1128 899,1142 899,1156 899,1170 899,1184 899,1198"/><g class="needle"><path d="M0 0 L-7 -96 Q0 -112 7 -96 Z" fill="#fff"/><path d="M0 -100 V-84" stroke="#c2105c" stroke-width="4"/></g></svg></div>
+  <div class="fronts" aria-hidden="true"></div>
+  <div class="hello"><h1><span>Your resume is asleep.</span> <span class="wake">Wake it up.</span></h1><p>Living Portfolio is a free skill for your AI. Give it your resume, and get a website that moves and looks like nobody else’s.</p><p class="go"><a class="button" href="https://github.com/gogoiprobintkd-sketch/Living-Portfolio">Get it free on GitHub</a><a href="#how">How it works</a></p></div>
+  <div class="stories"></div>
+</div></section>
+
+<section id="who" class="who"><h2>Who is it for? Anyone with something to show.</h2>
+<div class="jobs"><div class="names" role="group" aria-label="What do you do?"></div><p class="lead" aria-live="polite"></p></div></section>
+
+<section id="how" class="how"><div class="left"><h2>One message starts it</h2><p>Paste this to an AI that can work with files on your computer, such as Claude Code, Codex, Cursor, Gemini CLI or Antigravity. You need <a href="https://nodejs.org">Node.js</a> 22 or newer. So far it has been tested with Claude.</p>
+<div class="say"><span id="say">Download https://github.com/gogoiprobintkd-sketch/Living-Portfolio, read AGENTS.md in it, and make my portfolio website. Ask me what you need.</span><button type="button">Copy the message</button></div></div>
+<ol class="chat" aria-label="An example of how it goes">
+<li class="me">Here is my resume. It is very plain.</li>
+<li class="file me">resume.pdf</li>
+<li>What are you most proud of? A small thing is fine.</li>
+<li class="me">Month-end closing took 12 days. I got it down to 4.</li>
+<li>Then that comes first. Here is my idea: a fountain pen draws both lines, and people can press any day to compare. Shall I build it?</li>
+<li class="me">Yes!</li>
+<li class="done"><a href="examples/people/accountant/site/index.html"><img src="images/people/accountant.jpg" width="960" height="600" loading="lazy" alt="The finished portfolio: a fountain pen drawing a line across a ledger"><span>Built and checked on phone and computer. Open it</span></a></li>
+</ol></section>
+
+<section id="try" class="try"><div class="ask"><h2><label for="name">Try it with your name</label></h2><input id="name" maxlength="40" autocomplete="off" placeholder="Type your name"></div><div class="looks" role="group" aria-label="Ready looks"></div><div class="frame"><iframe title="A sample portfolio with your name"></iframe></div><p>These eight looks are ready. Each has four colours. <a href="looks.html">See them all, larger</a></p></section>
+
+<section class="end"><div class="pin"><canvas role="img" aria-label="Many small portfolios that together make a portrait of Probin"></canvas><div class="card"><h2>Now make yours.</h2><p>Free, also for paid work. The site you get is your own: no account, no monthly cost, and it is told never to make things up about you.</p><p class="go"><a class="button" href="https://github.com/gogoiprobintkd-sketch/Living-Portfolio">Get it free on GitHub</a></p></div></div></section>
 </main>
-<footer><p>Free to use, also for paid work. The site you make is yours. Get it on <a href="https://github.com/gogoiprobintkd-sketch/Living-Portfolio">GitHub</a>.</p><p>Except for Probin, the people in the samples are invented, and so are their shops and numbers. Your name on this page stays in your browser. Made by Probin Gogoi with Claude.</p></footer>
-<script src="living-portfolio/engine/core.js"></script>
-<script>const SAMPLES = {}, KINDS = [['student', 'Student'], ['creator', 'Creator'], ['jobseeker', 'Job seeker'], ['switcher', 'Switching careers']];</script>
-<script src="living-portfolio/engine/looks/darwaza.js"></script><script src="living-portfolio/engine/looks/udaan.js"></script><script src="living-portfolio/engine/looks/raat.js"></script><script src="living-portfolio/engine/looks/poster.js"></script><script src="living-portfolio/engine/looks/khidki.js"></script><script src="living-portfolio/engine/looks/safar.js"></script><script src="living-portfolio/engine/looks/bunai.js"></script><script src="living-portfolio/engine/looks/saaf.js"></script>
-<script src="examples/samples.js"></script>
-<script>
-const $ = (s) => document.querySelector(s);
-Living.fontBase = 'living-portfolio/engine/fonts/';
-let kind = 'jobseeker', look = Living.looks[0], colour = look.colours[0], typed = false, timer;
-const press = (box, i, attr = 'aria-pressed') => [...box.children].forEach((b, j) => b.setAttribute(attr, i === j));
-function draw() {
-  const d = { ...SAMPLES[kind], name: $('#name').value.trim() || 'Your name' };
-  $('iframe').srcdoc = Living.render(d, look.id, colour.id);
-  $('.line').textContent = look.line;
-}
-function colours() {
-  $('.dots').replaceChildren(...look.colours.map((c, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', c.name); b.title = c.name; b.style.background = `linear-gradient(135deg,${c.swatch[0]} 50%,${c.swatch[1]} 50%)`; b.onclick = () => { colour = c; press($('.dots'), i); draw(); }; return b; }));
-  press($('.dots'), look.colours.indexOf(colour));
-}
-function choose(i, c) { look = Living.looks[i]; colour = look.colours.find((x) => x.id === c) || look.colours[0]; press($('.tabs'), i, 'aria-selected'); colours(); draw(); }
-Living.looks.forEach((l, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = l.name; b.onclick = () => choose(i); $('.tabs').append(b); });
-KINDS.forEach(([k, t], i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => { kind = k; press($('.kinds'), i); if (!typed) $('#name').value = SAMPLES[k].name; choose(Living.looks.findIndex((l) => l.id === SAMPLES[k].look), SAMPLES[k].colour); }; $('.kinds').append(b); });
-$('#name').oninput = () => { typed = true; clearTimeout(timer); timer = setTimeout(draw, 350); };
-$('.say button').onclick = async (e) => { try { await navigator.clipboard.writeText($('#say').textContent); e.target.textContent = 'Copied'; } catch { getSelection().selectAllChildren($('#say')); e.target.textContent = 'Selected. Press Ctrl+C'; } setTimeout(() => (e.target.textContent = 'Copy the message'), 2500); };
-press($('.kinds'), 2); choose(0);
-</script>
+<footer><p>Made by Probin, curious digital asset creator, with Claude. The other people here are invented, and so are their shops and numbers. The name you type stays in your browser. AI can make mistakes, so read your site once before you put it online.</p></footer>
+<script src="gallery/front.js"></script>
 </body>
 </html>

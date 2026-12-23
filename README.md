@@ -6,6 +6,8 @@
 
 **Give your AI a resume. Get a website that moves.**
 
+**Made with [Claude](https://claude.com/claude-code)** by [Probin](https://github.com/gogoiprobintkd-sketch), curious digital asset creator.
+
 This is a free skill for AI agents. It helps you understand what a portfolio should say, plans yours with you, finds the words, and then makes an animated, interactive website. For students, school leavers, job seekers, office professionals, nurses, career switchers, photographers, marketers, creators, freelancers, shops and anyone else. You do not need to know coding or design.
 
 *Resume do, LinkedIn PDF do, ya bas chat mein likh do. AI aapki portfolio website bana dega.*

@@ -141,17 +141,16 @@ const seen = new IntersectionObserver((l) => l.forEach((e) => e.isIntersecting &
 $('.say button').onclick = async (e) => { const b = e.target; try { await navigator.clipboard.writeText($('#say').textContent); b.textContent = 'Copied'; } catch { getSelection().selectAllChildren($('#say')); b.textContent = 'Selected. Now copy it'; } setTimeout(() => (b.textContent = 'Copy the message'), 2500); };
 
 // ---- a ready look with your own name. It loads only when you come near it.
-const load = (src) => new Promise((yes, no) => { const s = document.createElement('script'); s.src = src; s.onload = yes; s.onerror = no; document.head.append(s); });
+const load = (src) => new Promise((yes, no) => { const s = document.createElement('script'); s.async = false; s.src = src; s.onload = yes; s.onerror = no; document.head.append(s); });
 new IntersectionObserver(async ([e], me) => {
   if (!e.isIntersecting) return; me.disconnect();
-  window.SAMPLES = {}; await load('living-portfolio/engine/core.js');
-  for (const l of ['darwaza', 'udaan', 'raat', 'poster', 'khidki', 'safar', 'bunai', 'saaf']) await load(`living-portfolio/engine/looks/${l}.js`);
-  await load('examples/samples.js'); Living.fontBase = 'living-portfolio/engine/fonts/';
+  window.SAMPLES = {}; // All at once, but they run in this order.
+  await Promise.all(['living-portfolio/engine/core.js', ...['darwaza', 'udaan', 'raat', 'poster', 'khidki', 'safar', 'bunai', 'saaf'].map((l) => `living-portfolio/engine/looks/${l}.js`), 'examples/samples.js'].map(load)); Living.fontBase = 'living-portfolio/engine/fonts/';
   let look = Living.looks[0], timer; const who = { darwaza: 'creator', udaan: 'student', poster: 'creator', khidki: 'student', safar: 'switcher', bunai: 'switcher' };
   const paint = () => { const d = { ...SAMPLES[who[look.id] || 'jobseeker'] }, n = $('#name').value.trim(); if (n) d.name = n; $('.frame iframe').srcdoc = Living.render(d, look.id, look.colours[0].id); $$('.looks button').forEach((b, i) => b.setAttribute('aria-pressed', Living.looks[i] === look)); };
   Living.looks.forEach((l) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = l.name; b.title = l.line; b.onclick = () => { look = l; paint(); }; $('.looks').append(b); });
   $('#name').oninput = () => { clearTimeout(timer); timer = setTimeout(paint, 350); }; paint();
-}, { rootMargin: '900px' }).observe($('#try'));
+}, { rootMargin: '2500px' }).observe($('#try'));
 
 // ---- the end: you leave one small portfolio, and many of them make a portrait
 const end = $('.end'), canvas = $('canvas', end), pen = canvas.getContext('2d'), tiles = new Image(), first = new Image(), face = new Image(), shirt = new Image();
